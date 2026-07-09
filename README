@@ -1,0 +1,71 @@
+# Real-Time IoT Latency Measurement using ESP32 and MQTT
+
+## Overview
+
+This project was developed as part of my Bachelor's thesis at Metropolia University of Applied Sciences.
+
+The objective was to design and evaluate a real-time IoT communication system using two ESP32 boards connected through the MQTT protocol. The project measures communication latency under different network conditions and analyzes the collected data using Python.
+
+---
+
+## Features
+
+- ESP32 Sender & Receiver
+- MQTT Communication
+- Real-Time Latency Measurement
+- Timestamp Synchronization
+- Python Data Analysis
+- Statistical Evaluation
+- Visualization of Experimental Results
+
+---
+
+## Technologies
+
+- ESP32
+- Arduino IDE
+- MQTT
+- Mosquitto Broker
+- Python
+- Pandas
+- Matplotlib
+- CSV
+- JSON
+
+---
+
+## Project Structure
+
+```
+sender/
+receiver/
+analysis/
+results/
+images/
+```
+
+---
+
+## Results
+
+The experiments include:
+
+- Round-trip latency
+- One-way latency
+- QoS comparison
+- Distance comparison
+- NTP synchronization analysis
+
+The collected data is analyzed and visualized using Python.
+
+---
+
+## Skills Demonstrated
+
+- Embedded Programming
+- IoT Systems
+- Wireless Communication
+- MQTT
+- Python Data Analysis
+- Network Performance Evaluation
+- Experimental Design
