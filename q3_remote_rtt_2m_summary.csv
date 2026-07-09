@@ -1,0 +1,2 @@
+Samples,Mean (ms),Median (ms),Min (ms),Max (ms),Std / Jitter (ms),95th Percentile (ms)
+300,2232.7633333333333,2235.0,665.0,4212.0,664.6083972746524,3308.2000000000007

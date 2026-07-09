@@ -1,0 +1,8 @@
+metric,QoS0,QoS1
+Count,265,152
+Mean (ms),139.96,154.79
+Median (ms),137.00,135.00
+Min (ms),17.00,26.00
+Max (ms),325.00,401.00
+Std / Jitter (ms),62.39,96.57
+95th Percentile (ms),247.40,307.80
